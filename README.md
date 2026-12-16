@@ -1,11 +1,11 @@
 <!-- ============================== HEADER ============================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3d59a1,100:bb9af7&height=220&section=header&text=Sachin%20Tripathi&fontSize=62&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=AI%20%2F%20ML%20Engineer%20%C2%B7%20NLP%20%C2%B7%20Deep%20Learning&descSize=20&descAlignY=58" alt="Sachin Tripathi" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3d59a1,100:bb9af7&height=220&section=header&text=Sachin%20Tripathi&fontSize=62&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=AI%20%2F%20ML%20Engineer%20%C2%B7%20Backend%20Developer%20%C2%B7%20NLP&descSize=20&descAlignY=58" alt="Sachin Tripathi" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/SachinTripathi56">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=BB9AF7&center=true&vCenter=true&multiline=false&repeat=true&width=720&height=50&lines=Computer+Science+undergrad+%40+SMVDU;Fine-tuning+LLMs+for+clinical+NLP;Building+real-time+AI+interview+systems;Computer+vision+%C2%B7+face+verification+%C2%B7+emotion+AI;From+model+training+to+shipped+product+%F0%9F%9A%80" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=BB9AF7&center=true&vCenter=true&multiline=false&repeat=true&width=720&height=50&lines=AI%2FML+Engineer+%26+Backend+Developer;Computer+Science+undergrad+%40+SMVDU;Backend+APIs+with+FastAPI%2C+Spring+Boot+%26+AWS;Fine-tuning+LLMs+for+clinical+NLP;Building+real-time+AI+interview+systems;Computer+vision+%C2%B7+face+verification+%C2%B7+emotion+AI;From+model+training+to+shipped+product+%F0%9F%9A%80" alt="Typing intro"/>
   </a>
 </p>
 
@@ -26,7 +26,7 @@
 
 ```python
 class SachinTripathi:
-    role       = "AI/ML Engineer · Computer Science undergraduate"
+    role       = "AI/ML Engineer · Backend Developer · CS undergraduate"
     university = "Shri Mata Vaishno Devi University (B.Tech CSE, 2023 – present)"
     focus      = ["NLP & LLM fine-tuning", "Clinical information extraction",
                   "AI-driven interviewing", "Computer vision & emotion recognition"]
