@@ -40,71 +40,14 @@ class SachinTripathi:
 
 ## 🚀 Featured projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🩺 Clario: Clinical NLP for Patient Symptom Diaries
-<sub>AMD Developer Hackathon · Oct 2026 · team project</sub>
-
-Fine-tuned **Gemma 4 E4B with LoRA** to extract symptoms, negation, family history, onset and severity as
-HPO medical codes.
-
-- F1 **0.36 → 0.69** on 100 synthetic test diaries (zero-shot Gemma 4 31B: 0.47)
-- 2,992-diary synthetic dataset with disease-disjoint splits
-- **5.3 GB GGUF** for offline CPU inference (F1 0.64)
-- De-identification before remote calls, quote-grounded codes, clinician console
-
-`Gemma 4` `LoRA` `vLLM` `llama.cpp` `FastAPI` `React`
-
-</td>
-<td width="50%" valign="top">
-
-### 🎙️ [AI Interview Bot](https://github.com/SachinTripathi56/Ai_interview_bot)
-<sub>NLP · computer vision · real-time systems</sub>
-
-LLM mock interviewer that asks role-specific questions, transcribes spoken answers, scores them and proctors
-identity live over the webcam.
-
-- Face verification **99.0 %** on LFW (EER 1.47 %) with ArcFace + alignment
-- Live proctoring at **4 fps**; impostor flagged within 5 s
-- Speech-to-text **12.2 % WER** on LibriSpeech
-- Full [technical evaluation report](https://github.com/SachinTripathi56/Ai_interview_bot/blob/main/docs/EVALUATION_REPORT.md)
-
-`Gemini` `ArcFace` `MediaPipe` `FastAPI` `WebSocket` `React`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 Multimodal Emotion Recognition (Face + EEG)
-<sub>Team project · deep learning</sub>
-
-CNN–BiLSTM facial-expression model with an EEG branch and decision-level fusion.
-
-- **3.13 M-parameter** CNN–BiLSTM trained on 28,709 FER-2013 faces
-- **58.9 %** accuracy, macro-AUC 0.883 on 7,178 test images
-- 1D CNN–BiLSTM over EEG signals from 23 participants (DREAMER)
-
-`TensorFlow` `Keras` `CNN` `BiLSTM` `FER-2013` `DREAMER`
-
-</td>
-<td width="50%" valign="top">
-
-### 🍽️ [Mess Billing System](https://github.com/SachinTripathi56/Mess_billing_software)
-<sub>Backend developer · SMVDU · Dec 2025 – Apr 2026</sub>
-
-Production billing backend for the university mess.
-
-- Serves **200+ users** on AWS EC2
-- Workflow automation cut manual effort by **70 %**
-
-`Java` `Backend` `AWS EC2`
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://github.com/SachinTripathi56/Ai_interview_bot"><img src="assets/card-interview-bot.svg" width="49%" alt="AI Interview Bot: 99.0% face verification on LFW, 4 fps live proctoring, 12.2% speech WER"/></a>
+  <img src="assets/card-clario.svg" width="49%" alt="Clario: clinical NLP, F1 0.36 to 0.69 with LoRA-tuned Gemma 4, 5.3 GB GGUF for CPU"/>
+</p>
+<p align="center">
+  <a href="https://github.com/SachinTripathi56/Ai_interview_bot/blob/main/docs/EVALUATION_REPORT.md"><img src="assets/card-emotion.svg" width="49%" alt="Emotion recognition: 3.13M-parameter CNN-BiLSTM, 58.9% FER-2013 accuracy, 0.883 macro ROC-AUC"/></a>
+  <a href="https://github.com/SachinTripathi56/Mess_billing_software"><img src="assets/card-mess-billing.svg" width="49%" alt="Mess Billing System: 200+ users, 70% less manual work, AWS EC2"/></a>
+</p>
 
 ---
 
